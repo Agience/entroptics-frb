@@ -1,0 +1,33 @@
+{
+  "title": "An untuned rank-selection and reconstruction procedure recovers CHIME/FRB burst morphology",
+  "description": "An untuned rank-selection and reconstruction procedure applied to public CHIME/FRB Catalog 1 waterfalls, compared against the fitburst forward model.",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Sessford, Ikailo John",
+      "affiliation": "Ikailo Inc.",
+      "orcid": "0009-0002-0150-4027"
+    }
+  ],
+  "keywords": [
+    "fast radio bursts",
+    "CHIME/FRB",
+    "rank selection",
+    "random matrix theory",
+    "radio astronomy"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Agience/entroptics-frb",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.21273400",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ],
+  "version": "0.1.2"
+}
